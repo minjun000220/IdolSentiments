@@ -8,44 +8,44 @@
   "NJZ",
   "엔제이지"
  ],
- "updated_at": "2026-12-02T16:38:52Z",
+ "updated_at": "2026-12-05T02:20:23Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 37846,
-  "sentences": 56146,
-  "mentions": 43427
+  "docs": 39961,
+  "sentences": 58897,
+  "mentions": 45628
  },
  "group": {
-  "favor": 43.86,
-  "favor_direct": 30.54,
-  "favor_members": 57.19,
+  "favor": 43.88,
+  "favor_direct": 31.04,
+  "favor_members": 56.72,
   "controversy": 0.48,
-  "net": 0.03,
-  "energy": 17010.89,
-  "n": 43427.0,
-  "n_direct": 28945.0,
-  "interest": 72.57,
-  "mentions_per_day": 482.52
+  "net": 0.04,
+  "energy": 17426.59,
+  "n": 45628.0,
+  "n_direct": 31211.0,
+  "interest": 73.15,
+  "mentions_per_day": 506.98
  },
  "members": [
   {
    "rank": 1,
    "name": "해린",
-   "favor": 67.49,
+   "favor": 65.9,
    "interest": 100.0,
-   "intensity": 56.53,
-   "controversy": 0.29,
-   "net": 0.41,
-   "n": 5099,
-   "share": 0.27,
+   "intensity": 55.85,
+   "controversy": 0.3,
+   "net": 0.4,
+   "n": 5190,
+   "share": 0.26,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 64.72,
-   "favor_hi": 69.85,
+   "favor_lo": 63.24,
+   "favor_hi": 69.36,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.35,
+   "mention_share": 0.36,
    "examples": [
     "강해린 진짜 예뻐",
     "나 고양이상 진짜 사랑하는데 그거 나임 진짜 나한테 해린은 완벽?함"
@@ -54,64 +54,64 @@
   {
    "rank": 2,
    "name": "다니엘",
-   "favor": 59.13,
-   "interest": 94.41,
-   "intensity": 41.62,
+   "favor": 59.05,
+   "interest": 90.29,
+   "intensity": 41.49,
    "controversy": 0.43,
    "net": 0.14,
-   "n": 4814,
-   "share": 0.39,
+   "n": 4686,
+   "share": 0.4,
    "rank_lo": 2,
    "rank_hi": 2,
-   "favor_lo": 58.01,
-   "favor_hi": 60.05,
+   "favor_lo": 58.05,
+   "favor_hi": 59.92,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.33,
    "examples": [
-    "다니엘 예쁘닫.😊",
-    "다니엘 말처럼 뉴진스는 네버다이 😢😢 돌아오지 못해도 응원하고 있을게요 뉴진스"
+    "다니엘 건강하네 ㅎㅎ",
+    "뉴진스 보고싶어 다니엘 힘내길,,"
    ]
   },
   {
    "rank": 3,
    "name": "민지",
-   "favor": 49.46,
-   "interest": 31.5,
-   "intensity": 52.77,
-   "controversy": 0.34,
-   "net": 0.33,
-   "n": 1606,
+   "favor": 50.49,
+   "interest": 32.0,
+   "intensity": 53.72,
+   "controversy": 0.33,
+   "net": 0.35,
+   "n": 1661,
    "share": 0.13,
    "rank_lo": 3,
    "rank_hi": 3,
-   "favor_lo": 46.94,
-   "favor_hi": 52.37,
+   "favor_lo": 47.66,
+   "favor_hi": 53.36,
    "low_sample": false,
    "quadrant": "조용한 호감",
-   "mention_share": 0.11,
+   "mention_share": 0.12,
    "examples": [
-    "민지 나이먹을수록 더이뻐지는듯..",
-    "김민지 사랑해 다섯이서 꼭 보자"
+    "사랑해, 민지야.❤❤❤",
+    "민지 실물 본 날 아직도 생생함..."
    ]
   },
   {
    "rank": 4,
    "name": "하니",
-   "favor": 45.99,
-   "interest": 41.05,
-   "intensity": 47.02,
+   "favor": 45.05,
+   "interest": 40.75,
+   "intensity": 46.63,
    "controversy": 0.4,
-   "net": 0.2,
-   "n": 2093,
+   "net": 0.19,
+   "n": 2115,
    "share": 0.15,
    "rank_lo": 4,
    "rank_hi": 5,
-   "favor_lo": 43.49,
-   "favor_hi": 48.28,
+   "favor_lo": 42.95,
+   "favor_hi": 47.45,
    "low_sample": false,
    "quadrant": "논란 중심",
-   "mention_share": 0.14,
+   "mention_share": 0.15,
    "examples": [
     "하니씨잘하고있어요!",
     "하니 생각보다 훨씬 잘 한다고 생각하면서 보고있다"
@@ -120,20 +120,20 @@
   {
    "rank": 5,
    "name": "혜인",
-   "favor": 43.44,
-   "interest": 17.06,
-   "intensity": 53.35,
-   "controversy": 0.31,
-   "net": 0.38,
-   "n": 870,
+   "favor": 42.02,
+   "interest": 14.74,
+   "intensity": 52.32,
+   "controversy": 0.32,
+   "net": 0.36,
+   "n": 765,
    "share": 0.06,
    "rank_lo": 4,
    "rank_hi": 5,
-   "favor_lo": 40.63,
-   "favor_hi": 46.44,
+   "favor_lo": 38.8,
+   "favor_hi": 44.79,
    "low_sample": false,
    "quadrant": "관심 부족",
-   "mention_share": 0.06,
+   "mention_share": 0.05,
    "examples": [
     "Hyein is so adorable 🥹❤",
     "혜인씨 이건 정말 넘사벽이다"
@@ -142,16 +142,16 @@
  ],
  "by_source": {
   "dcinside": {
-   "n": 728,
+   "n": 758,
    "pos_ratio": 0.4,
-   "net": 0.3,
+   "net": 0.31,
    "controversy": 0.35
   },
   "youtube": {
-   "n": 42699,
-   "pos_ratio": 0.35,
+   "n": 44870,
+   "pos_ratio": 0.36,
    "net": 0.03,
-   "controversy": 0.49
+   "controversy": 0.48
   }
  },
  "history": [
@@ -335,6 +335,19 @@
     "민지": 49.46,
     "하니": 45.99,
     "혜인": 43.44
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "favor": 43.88,
+   "interest": 73.15,
+   "mentions_per_day": 506.98,
+   "members": {
+    "해린": 65.9,
+    "다니엘": 59.05,
+    "민지": 50.49,
+    "하니": 45.05,
+    "혜인": 42.02
    }
   }
  ]

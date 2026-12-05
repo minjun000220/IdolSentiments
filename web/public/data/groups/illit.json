@@ -7,63 +7,85 @@
   "ILL-IT",
   "I'll-It"
  ],
- "updated_at": "2026-12-02T16:24:41Z",
+ "updated_at": "2026-12-05T02:08:27Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 96150,
-  "sentences": 111394,
-  "mentions": 88448
+  "docs": 104978,
+  "sentences": 120420,
+  "mentions": 95150
  },
  "group": {
-  "favor": 56.08,
-  "favor_direct": 53.21,
-  "favor_members": 58.95,
+  "favor": 56.1,
+  "favor_direct": 53.09,
+  "favor_members": 59.11,
   "controversy": 0.26,
-  "net": 0.48,
-  "energy": 46237.84,
-  "n": 88448.0,
-  "n_direct": 51078.0,
-  "interest": 80.91,
-  "mentions_per_day": 982.76
+  "net": 0.49,
+  "energy": 46825.7,
+  "n": 95150.0,
+  "n_direct": 54763.0,
+  "interest": 81.77,
+  "mentions_per_day": 1057.22
  },
  "members": [
   {
    "rank": 1,
    "name": "원희",
-   "favor": 74.09,
+   "favor": 74.1,
    "interest": 100.0,
-   "intensity": 62.98,
+   "intensity": 63.01,
    "controversy": 0.22,
    "net": 0.56,
-   "n": 13861,
-   "share": 0.37,
+   "n": 14858,
+   "share": 0.36,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 73.5,
-   "favor_hi": 74.67,
+   "favor_lo": 73.65,
+   "favor_hi": 74.62,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.37,
    "examples": [
     "원희 완전 여신이네.",
-    "실력 성장이 저렇게 빠를 수도 있구나 늘 놀라운 원희👍🏻"
+    "일본예능때 천연덕스러운 원희한테 완전반함"
    ]
   },
   {
    "rank": 2,
+   "name": "민주",
+   "favor": 54.17,
+   "interest": 56.1,
+   "intensity": 57.49,
+   "controversy": 0.26,
+   "net": 0.47,
+   "n": 8336,
+   "share": 0.18,
+   "rank_lo": 2,
+   "rank_hi": 3,
+   "favor_lo": 53.16,
+   "favor_hi": 55.28,
+   "low_sample": false,
+   "quadrant": "인기",
+   "mention_share": 0.21,
+   "examples": [
+    "와 민주 점점 더 예뻐지네ㄷㄷ",
+    "박민주 식세븐할 때 특유의 표정(?)이 좋음"
+   ]
+  },
+  {
+   "rank": 3,
    "name": "윤아",
-   "favor": 53.93,
-   "interest": 36.04,
-   "intensity": 59.88,
-   "controversy": 0.22,
+   "favor": 53.29,
+   "interest": 34.86,
+   "intensity": 59.71,
+   "controversy": 0.23,
    "net": 0.55,
-   "n": 4995,
+   "n": 5179,
    "share": 0.15,
    "rank_lo": 2,
    "rank_hi": 3,
-   "favor_lo": 52.71,
-   "favor_hi": 55.06,
+   "favor_lo": 52.19,
+   "favor_hi": 54.57,
    "low_sample": false,
    "quadrant": "조용한 호감",
    "mention_share": 0.13,
@@ -73,41 +95,19 @@
    ]
   },
   {
-   "rank": 3,
-   "name": "민주",
-   "favor": 53.21,
-   "interest": 53.36,
-   "intensity": 57.08,
-   "controversy": 0.27,
-   "net": 0.47,
-   "n": 7396,
-   "share": 0.18,
-   "rank_lo": 2,
-   "rank_hi": 3,
-   "favor_lo": 52.06,
-   "favor_hi": 54.35,
-   "low_sample": false,
-   "quadrant": "인기",
-   "mention_share": 0.2,
-   "examples": [
-    "와 민주 점점 더 예뻐지네ㄷㄷ",
-    "민주 표정 너무 잘 쓰고"
-   ]
-  },
-  {
    "rank": 4,
    "name": "이로하",
-   "favor": 50.5,
-   "interest": 35.25,
-   "intensity": 58.33,
-   "controversy": 0.24,
+   "favor": 50.77,
+   "interest": 34.81,
+   "intensity": 58.73,
+   "controversy": 0.23,
    "net": 0.53,
-   "n": 4886,
+   "n": 5172,
    "share": 0.13,
    "rank_lo": 4,
    "rank_hi": 4,
-   "favor_lo": 49.18,
-   "favor_hi": 51.71,
+   "favor_lo": 49.63,
+   "favor_hi": 52.0,
    "low_sample": false,
    "quadrant": "관심 부족",
    "mention_share": 0.13,
@@ -119,37 +119,37 @@
   {
    "rank": 5,
    "name": "모카",
-   "favor": 43.6,
-   "interest": 44.96,
-   "intensity": 47.09,
+   "favor": 44.46,
+   "interest": 46.05,
+   "intensity": 47.53,
    "controversy": 0.32,
    "net": 0.36,
-   "n": 6232,
-   "share": 0.17,
+   "n": 6842,
+   "share": 0.18,
    "rank_lo": 5,
    "rank_hi": 5,
-   "favor_lo": 42.48,
-   "favor_hi": 44.65,
+   "favor_lo": 43.26,
+   "favor_hi": 45.6,
    "low_sample": false,
    "quadrant": "화제성",
    "mention_share": 0.17,
    "examples": [
-    "세상에 모카아아!!!❤ 정말 보고 싶어요",
-    "다들 모카가 복귀했을때 더 감싸줄수있게 멤버들이 더 열심히 성장하려고 한거같은 느낌을 받았음 1-2년동안"
+    "다행이야 모카소녀ㅜㅜ",
+    "세상에 모카아아!!!❤ 정말 보고 싶어요"
    ]
   }
  ],
  "by_source": {
   "dcinside": {
-   "n": 15553,
+   "n": 17484,
    "pos_ratio": 0.38,
    "net": 0.24,
    "controversy": 0.38
   },
   "youtube": {
-   "n": 72895,
+   "n": 77666,
    "pos_ratio": 0.57,
-   "net": 0.5,
+   "net": 0.51,
    "controversy": 0.25
   }
  },
@@ -334,6 +334,19 @@
     "민주": 53.21,
     "이로하": 50.5,
     "모카": 43.6
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "favor": 56.1,
+   "interest": 81.77,
+   "mentions_per_day": 1057.22,
+   "members": {
+    "원희": 74.1,
+    "민주": 54.17,
+    "윤아": 53.29,
+    "이로하": 50.77,
+    "모카": 44.46
    }
   }
  ]
