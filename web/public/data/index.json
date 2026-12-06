@@ -8,9 +8,9 @@
     "아이브",
     "Ive"
    ],
-   "updated_at": "2026-12-05T02:09:45Z",
-   "favor": 60.83,
-   "interest": 75.27,
+   "updated_at": "2026-12-06T01:26:10Z",
+   "favor": 60.69,
+   "interest": 75.92,
    "members": [
     "리즈",
     "유진",
@@ -20,7 +20,7 @@
     "나오이 레이"
    ],
    "top_member": "리즈",
-   "mentions": 54681
+   "mentions": 57773
   },
   {
    "key": "newjeans",
@@ -32,9 +32,9 @@
     "NJZ",
     "엔제이지"
    ],
-   "updated_at": "2026-12-05T02:20:23Z",
-   "favor": 43.88,
-   "interest": 73.15,
+   "updated_at": "2026-12-06T01:36:54Z",
+   "favor": 44.18,
+   "interest": 73.45,
    "members": [
     "해린",
     "다니엘",
@@ -43,7 +43,7 @@
     "혜인"
    ],
    "top_member": "해린",
-   "mentions": 45628
+   "mentions": 46814
   },
   {
    "key": "리센느",
@@ -52,9 +52,9 @@
     "리센느",
     "RESCENE"
    ],
-   "updated_at": "2026-12-05T02:52:22Z",
-   "favor": 60.82,
-   "interest": 81.98,
+   "updated_at": "2026-12-06T02:26:55Z",
+   "favor": 60.76,
+   "interest": 81.99,
    "members": [
     "미나미",
     "원이",
@@ -63,7 +63,7 @@
     "제나"
    ],
    "top_member": "미나미",
-   "mentions": 96906
+   "mentions": 97021
   },
   {
    "key": "bts",
@@ -74,9 +74,9 @@
     "防彈少年團",
     "비티에스"
    ],
-   "updated_at": "2026-12-05T01:16:26Z",
-   "favor": 57.79,
-   "interest": 80.86,
+   "updated_at": "2026-12-06T00:20:17Z",
+   "favor": 57.84,
+   "interest": 81.18,
    "members": [
     "지민",
     "뷔",
@@ -87,7 +87,7 @@
     "슈가"
    ],
    "top_member": "지민",
-   "mentions": 88100
+   "mentions": 90505
   },
   {
    "key": "girlsgeneration",
@@ -100,21 +100,21 @@
     "So nyeo shsi dae",
     "SNSD"
    ],
-   "updated_at": "2026-12-05T01:31:04Z",
-   "favor": 54.61,
-   "interest": 75.68,
+   "updated_at": "2026-12-06T00:35:47Z",
+   "favor": 54.13,
+   "interest": 75.98,
    "members": [
     "태연",
     "효연",
     "유리",
     "윤아",
     "써니",
-    "수영",
     "서현",
+    "수영",
     "티파니 영"
    ],
    "top_member": "태연",
-   "mentions": 56645
+   "mentions": 58084
   },
   {
    "key": "illit",
@@ -125,9 +125,9 @@
     "ILL-IT",
     "I'll-It"
    ],
-   "updated_at": "2026-12-05T02:08:27Z",
-   "favor": 56.1,
-   "interest": 81.77,
+   "updated_at": "2026-12-06T01:22:45Z",
+   "favor": 56.03,
+   "interest": 82.14,
    "members": [
     "원희",
     "민주",
@@ -136,7 +136,7 @@
     "모카"
    ],
    "top_member": "원희",
-   "mentions": 95150
+   "mentions": 98195
   },
   {
    "key": "twice",
@@ -147,14 +147,14 @@
     "TWICE",
     "톼이스"
    ],
-   "updated_at": "2026-12-05T02:26:54Z",
-   "favor": 50.27,
-   "interest": 70.37,
+   "updated_at": "2026-12-06T01:49:05Z",
+   "favor": 50.2,
+   "interest": 70.49,
    "members": [
     "나연",
     "지효",
-    "미나",
     "사나",
+    "미나",
     "정연",
     "채영",
     "모모",
@@ -162,7 +162,7 @@
     "쯔위"
    ],
    "top_member": "나연",
-   "mentions": 35989
+   "mentions": 36361
   }
  ]
 }
