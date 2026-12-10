@@ -5,149 +5,149 @@
   "리센느",
   "RESCENE"
  ],
- "updated_at": "2026-12-09T06:04:05Z",
+ "updated_at": "2026-12-10T10:02:43Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 96919,
-  "sentences": 128098,
-  "mentions": 98864
+  "docs": 119890,
+  "sentences": 160426,
+  "mentions": 124877
  },
  "group": {
-  "favor": 60.5,
-  "favor_direct": 56.74,
-  "favor_members": 64.25,
+  "favor": 61.09,
+  "favor_direct": 57.35,
+  "favor_members": 64.84,
   "controversy": 0.25,
-  "net": 0.5,
-  "energy": 47825.25,
-  "n": 98864.0,
-  "n_direct": 45007.0,
-  "interest": 82.22,
-  "mentions_per_day": 1098.49
+  "net": 0.49,
+  "energy": 65942.72,
+  "n": 124877.0,
+  "n_direct": 55312.0,
+  "interest": 84.96,
+  "mentions_per_day": 1387.52
  },
  "members": [
   {
    "rank": 1,
    "name": "미나미",
-   "favor": 75.02,
-   "interest": 81.68,
-   "intensity": 64.31,
-   "controversy": 0.22,
-   "net": 0.56,
-   "n": 14045,
-   "share": 0.3,
+   "favor": 74.91,
+   "interest": 80.27,
+   "intensity": 64.16,
+   "controversy": 0.23,
+   "net": 0.55,
+   "n": 18047,
+   "share": 0.28,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 74.59,
-   "favor_hi": 75.42,
+   "favor_lo": 74.48,
+   "favor_hi": 75.36,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.26,
    "examples": [
-    "미나미는 진짜 엄마가 교육을 잘 한거 같음",
-    "근데 미나미는 그냥 존나 잘하는데"
+    "미나미가 참 인간성이 정말 좋네 눈치도 빠르고",
+    "춤 때문에 욕먹어서 운게 아니라 연습 도와준 미나미가 고마워서 우네...ㅠㅠ"
    ]
   },
   {
    "rank": 2,
-   "name": "원이",
-   "favor": 63.65,
-   "interest": 100.0,
-   "intensity": 52.16,
-   "controversy": 0.34,
-   "net": 0.32,
-   "n": 17195,
-   "share": 0.33,
+   "name": "리브",
+   "favor": 65.2,
+   "interest": 51.97,
+   "intensity": 67.16,
+   "controversy": 0.2,
+   "net": 0.59,
+   "n": 11685,
+   "share": 0.16,
    "rank_lo": 2,
-   "rank_hi": 2,
-   "favor_lo": 62.52,
-   "favor_hi": 64.68,
+   "rank_hi": 3,
+   "favor_lo": 64.11,
+   "favor_hi": 66.21,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.32,
+   "mention_share": 0.17,
    "examples": [
-    "원이는 리더로서 통제확실하고",
-    "원이 진짜 너무 귀엽다"
+    "리브가 진짜 배려심이 많음.",
+    "리브가 진짜 특이함 ㅋㅋ"
    ]
   },
   {
    "rank": 3,
-   "name": "리브",
-   "favor": 62.32,
-   "interest": 51.52,
-   "intensity": 66.83,
-   "controversy": 0.2,
-   "net": 0.6,
-   "n": 8859,
-   "share": 0.15,
-   "rank_lo": 3,
+   "name": "원이",
+   "favor": 64.27,
+   "interest": 100.0,
+   "intensity": 50.77,
+   "controversy": 0.36,
+   "net": 0.28,
+   "n": 22484,
+   "share": 0.34,
+   "rank_lo": 2,
    "rank_hi": 3,
-   "favor_lo": 61.33,
-   "favor_hi": 63.39,
+   "favor_lo": 63.08,
+   "favor_hi": 65.28,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.16,
+   "mention_share": 0.32,
    "examples": [
-    "와…노래 진짜 높다…ㅈㄴ높네진짜…어케부르냐 저거 와 리브가 진짜 잘부른다….",
-    "리브 너무 잘부름.."
+    "원이의 이 웃는 얼굴이 너무 좋아",
+    "원이 웃음은 사람을 편안하게 만드는 무언가가 있는듯 ㅋㅋ"
    ]
   },
   {
    "rank": 4,
-   "name": "메이",
-   "favor": 53.43,
-   "interest": 42.26,
-   "intensity": 59.11,
-   "controversy": 0.28,
-   "net": 0.45,
-   "n": 7266,
-   "share": 0.13,
-   "rank_lo": 4,
-   "rank_hi": 4,
-   "favor_lo": 52.49,
-   "favor_hi": 54.36,
-   "low_sample": false,
-   "quadrant": "관심 부족",
-   "mention_share": 0.13,
-   "examples": [
-    "메이 너무 하찮고 귀여워 ㅠㅠ❤",
-    "메이 표정 ㅋㅋ"
-   ]
-  },
-  {
-   "rank": 5,
    "name": "제나",
-   "favor": 49.96,
-   "interest": 37.76,
-   "intensity": 59.2,
-   "controversy": 0.24,
-   "net": 0.53,
-   "n": 6492,
-   "share": 0.09,
-   "rank_lo": 5,
+   "favor": 52.34,
+   "interest": 37.67,
+   "intensity": 60.43,
+   "controversy": 0.22,
+   "net": 0.56,
+   "n": 8470,
+   "share": 0.1,
+   "rank_lo": 4,
    "rank_hi": 5,
-   "favor_lo": 49.05,
-   "favor_hi": 50.96,
+   "favor_lo": 51.5,
+   "favor_hi": 53.33,
    "low_sample": false,
    "quadrant": "관심 부족",
    "mention_share": 0.12,
    "examples": [
-    "의외로 제일 라이브 탄탄한건 제나인 것 같음 ㅋㅋ",
-    "생각보다 제나가 너무 잘부르는데..?"
+    "뭐야 제나는 진짜 지금이 미모 저점이 맞다 매일매일 더 이뻐지네",
+    "우리 제나가 노래를 참 잘해요~"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "메이",
+   "favor": 52.23,
+   "interest": 39.49,
+   "intensity": 58.63,
+   "controversy": 0.28,
+   "net": 0.44,
+   "n": 8879,
+   "share": 0.11,
+   "rank_lo": 4,
+   "rank_hi": 5,
+   "favor_lo": 51.33,
+   "favor_hi": 53.1,
+   "low_sample": false,
+   "quadrant": "관심 부족",
+   "mention_share": 0.13,
+   "examples": [
+    "햇살 메이가 제일 귀엽다!!!💚",
+    "늘 무대볼때마다 느끼지만 헤어 메이크업 의상코디 진짜 왠만한 대기업보다 훨씬 잘한다 ,,, 너무 이쁘게잘입힘"
    ]
   }
  ],
  "by_source": {
   "dcinside": {
-   "n": 15226,
-   "pos_ratio": 0.41,
-   "net": 0.33,
+   "n": 15734,
+   "pos_ratio": 0.4,
+   "net": 0.32,
    "controversy": 0.34
   },
   "youtube": {
-   "n": 83638,
-   "pos_ratio": 0.6,
-   "net": 0.51,
+   "n": 109143,
+   "pos_ratio": 0.59,
+   "net": 0.5,
    "controversy": 0.25
   }
  },
@@ -397,6 +397,19 @@
     "리브": 62.32,
     "메이": 53.43,
     "제나": 49.96
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "favor": 61.09,
+   "interest": 84.96,
+   "mentions_per_day": 1387.52,
+   "members": {
+    "미나미": 74.91,
+    "리브": 65.2,
+    "원이": 64.27,
+    "제나": 52.34,
+    "메이": 52.23
    }
   }
  ]
