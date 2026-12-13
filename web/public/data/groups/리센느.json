@@ -5,63 +5,63 @@
   "리센느",
   "RESCENE"
  ],
- "updated_at": "2026-12-12T11:50:23Z",
+ "updated_at": "2026-12-13T09:54:06Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 121803,
-  "sentences": 162215,
-  "mentions": 125802
+  "docs": 128502,
+  "sentences": 170084,
+  "mentions": 131846
  },
  "group": {
-  "favor": 61.02,
-  "favor_direct": 57.24,
-  "favor_members": 64.79,
-  "controversy": 0.25,
+  "favor": 60.68,
+  "favor_direct": 56.8,
+  "favor_members": 64.56,
+  "controversy": 0.26,
   "net": 0.49,
-  "energy": 63047.17,
-  "n": 125802.0,
-  "n_direct": 56231.0,
-  "interest": 85.04,
-  "mentions_per_day": 1397.8
+  "energy": 64956.65,
+  "n": 131846.0,
+  "n_direct": 57742.0,
+  "interest": 85.59,
+  "mentions_per_day": 1464.96
  },
  "members": [
   {
    "rank": 1,
    "name": "미나미",
-   "favor": 74.86,
-   "interest": 80.59,
-   "intensity": 64.08,
+   "favor": 74.53,
+   "interest": 81.73,
+   "intensity": 63.61,
    "controversy": 0.23,
-   "net": 0.55,
-   "n": 18104,
+   "net": 0.54,
+   "n": 18949,
    "share": 0.28,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 74.36,
-   "favor_hi": 75.33,
+   "favor_lo": 74.12,
+   "favor_hi": 74.93,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.26,
    "examples": [
     "미나미가 참 인간성이 정말 좋네 눈치도 빠르고",
-    "춤 때문에 욕먹어서 운게 아니라 연습 도와준 미나미가 고마워서 우네...ㅠㅠ"
+    "무대 실제로 보면 미나미 성량이 다 씹어먹음ㄷㄷ"
    ]
   },
   {
    "rank": 2,
    "name": "리브",
-   "favor": 65.14,
-   "interest": 51.87,
-   "intensity": 67.14,
-   "controversy": 0.2,
+   "favor": 65.57,
+   "interest": 55.17,
+   "intensity": 66.78,
+   "controversy": 0.21,
    "net": 0.59,
-   "n": 11651,
-   "share": 0.16,
+   "n": 12790,
+   "share": 0.17,
    "rank_lo": 2,
-   "rank_hi": 3,
-   "favor_lo": 64.21,
-   "favor_hi": 66.15,
+   "rank_hi": 2,
+   "favor_lo": 64.55,
+   "favor_hi": 66.62,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.17,
@@ -73,20 +73,20 @@
   {
    "rank": 3,
    "name": "원이",
-   "favor": 64.2,
+   "favor": 63.96,
    "interest": 100.0,
-   "intensity": 50.75,
+   "intensity": 50.74,
    "controversy": 0.36,
    "net": 0.28,
-   "n": 22463,
-   "share": 0.34,
-   "rank_lo": 2,
+   "n": 23184,
+   "share": 0.33,
+   "rank_lo": 3,
    "rank_hi": 3,
-   "favor_lo": 63.19,
-   "favor_hi": 65.37,
+   "favor_lo": 62.96,
+   "favor_hi": 64.97,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.32,
+   "mention_share": 0.31,
    "examples": [
     "원이의 이 웃는 얼굴이 너무 좋아",
     "원이 웃음은 사람을 편안하게 만드는 무언가가 있는듯 ㅋㅋ"
@@ -95,20 +95,20 @@
   {
    "rank": 4,
    "name": "제나",
-   "favor": 52.3,
-   "interest": 37.7,
-   "intensity": 60.41,
+   "favor": 52.49,
+   "interest": 40.04,
+   "intensity": 60.59,
    "controversy": 0.22,
    "net": 0.56,
-   "n": 8469,
+   "n": 9282,
    "share": 0.1,
    "rank_lo": 4,
    "rank_hi": 5,
-   "favor_lo": 51.44,
-   "favor_hi": 53.2,
+   "favor_lo": 51.71,
+   "favor_hi": 53.42,
    "low_sample": false,
    "quadrant": "관심 부족",
-   "mention_share": 0.12,
+   "mention_share": 0.13,
    "examples": [
     "뭐야 제나는 진짜 지금이 미모 저점이 맞다 매일매일 더 이뻐지네",
     "우리 제나가 노래를 참 잘해요~"
@@ -117,37 +117,37 @@
   {
    "rank": 5,
    "name": "메이",
-   "favor": 52.19,
-   "interest": 39.55,
-   "intensity": 58.61,
-   "controversy": 0.28,
-   "net": 0.44,
-   "n": 8884,
-   "share": 0.11,
+   "favor": 52.02,
+   "interest": 42.7,
+   "intensity": 57.07,
+   "controversy": 0.29,
+   "net": 0.42,
+   "n": 9899,
+   "share": 0.12,
    "rank_lo": 4,
    "rank_hi": 5,
-   "favor_lo": 51.27,
-   "favor_hi": 53.12,
+   "favor_lo": 51.15,
+   "favor_hi": 52.88,
    "low_sample": false,
    "quadrant": "관심 부족",
    "mention_share": 0.13,
    "examples": [
-    "햇살 메이가 제일 귀엽다!!!💚",
-    "늘 무대볼때마다 느끼지만 헤어 메이크업 의상코디 진짜 왠만한 대기업보다 훨씬 잘한다 ,,, 너무 이쁘게잘입힘"
+    "메이 부럽다 리센느콘서트 갈수있어서",
+    "햇살 메이가 제일 귀엽다!!!💚"
    ]
   }
  ],
  "by_source": {
   "dcinside": {
-   "n": 16747,
+   "n": 17604,
    "pos_ratio": 0.41,
-   "net": 0.32,
+   "net": 0.33,
    "controversy": 0.34
   },
   "youtube": {
-   "n": 109055,
+   "n": 114242,
    "pos_ratio": 0.59,
-   "net": 0.5,
+   "net": 0.49,
    "controversy": 0.25
   }
  },
@@ -436,6 +436,19 @@
     "원이": 64.2,
     "제나": 52.3,
     "메이": 52.19
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "favor": 60.68,
+   "interest": 85.59,
+   "mentions_per_day": 1464.96,
+   "members": {
+    "미나미": 74.53,
+    "리브": 65.57,
+    "원이": 63.96,
+    "제나": 52.49,
+    "메이": 52.02
    }
   }
  ]
