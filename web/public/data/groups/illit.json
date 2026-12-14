@@ -7,44 +7,44 @@
   "ILL-IT",
   "I'll-It"
  ],
- "updated_at": "2026-12-13T08:54:32Z",
+ "updated_at": "2026-12-14T09:16:55Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 129650,
-  "sentences": 145668,
-  "mentions": 112931
+  "docs": 133011,
+  "sentences": 149390,
+  "mentions": 115339
  },
  "group": {
-  "favor": 55.26,
-  "favor_direct": 52.5,
-  "favor_members": 58.02,
+  "favor": 55.16,
+  "favor_direct": 52.41,
+  "favor_members": 57.91,
   "controversy": 0.26,
-  "net": 0.48,
-  "energy": 48103.8,
-  "n": 112931.0,
-  "n_direct": 67648.0,
-  "interest": 83.78,
-  "mentions_per_day": 1254.79
+  "net": 0.47,
+  "energy": 47969.57,
+  "n": 115339.0,
+  "n_direct": 68631.0,
+  "interest": 84.02,
+  "mentions_per_day": 1281.54
  },
  "members": [
   {
    "rank": 1,
    "name": "원희",
-   "favor": 73.12,
+   "favor": 72.8,
    "interest": 100.0,
-   "intensity": 61.6,
-   "controversy": 0.23,
-   "net": 0.54,
-   "n": 17237,
-   "share": 0.38,
+   "intensity": 61.14,
+   "controversy": 0.24,
+   "net": 0.53,
+   "n": 18476,
+   "share": 0.39,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 72.59,
-   "favor_hi": 73.63,
+   "favor_lo": 72.33,
+   "favor_hi": 73.27,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.38,
+   "mention_share": 0.4,
    "examples": [
     "일본에서도 원희는 누군가가 가르쳐준 일본어를 잘 기억하고 활용한다고 좋아함ㅋㅋ",
     "역시 원희는 롯데팬이라 기세가 좋다는 나쁜 말은 하면 안되겠죠?"
@@ -53,17 +53,17 @@
   {
    "rank": 2,
    "name": "윤아",
-   "favor": 51.47,
-   "interest": 34.22,
-   "intensity": 58.41,
-   "controversy": 0.23,
+   "favor": 50.93,
+   "interest": 32.07,
+   "intensity": 58.28,
+   "controversy": 0.24,
    "net": 0.53,
-   "n": 5898,
+   "n": 5926,
    "share": 0.14,
    "rank_lo": 2,
    "rank_hi": 3,
-   "favor_lo": 50.56,
-   "favor_hi": 52.75,
+   "favor_lo": 49.7,
+   "favor_hi": 52.12,
    "low_sample": false,
    "quadrant": "조용한 호감",
    "mention_share": 0.13,
@@ -75,64 +75,64 @@
   {
    "rank": 3,
    "name": "민주",
-   "favor": 50.9,
-   "interest": 47.19,
-   "intensity": 55.97,
+   "favor": 50.4,
+   "interest": 44.21,
+   "intensity": 55.92,
    "controversy": 0.28,
    "net": 0.45,
-   "n": 8135,
-   "share": 0.17,
+   "n": 8168,
+   "share": 0.16,
    "rank_lo": 2,
    "rank_hi": 4,
-   "favor_lo": 49.81,
-   "favor_hi": 51.76,
+   "favor_lo": 49.52,
+   "favor_hi": 51.38,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.18,
+   "mention_share": 0.17,
    "examples": [
-    "민주는 진짜 얼굴이 오묘하게 생겼다..",
-    "@먀옹옹이 민주 특유의 저 눈빛이 진짜 너무 좋음"
+    "@먀옹옹이 민주 특유의 저 눈빛이 진짜 너무 좋음",
+    "민주도 진짜 예쁘다"
    ]
   },
   {
    "rank": 4,
    "name": "이로하",
    "favor": 49.57,
-   "interest": 34.43,
-   "intensity": 58.02,
+   "interest": 32.63,
+   "intensity": 58.23,
    "controversy": 0.24,
    "net": 0.52,
-   "n": 5935,
+   "n": 6029,
    "share": 0.12,
    "rank_lo": 3,
    "rank_hi": 4,
-   "favor_lo": 48.41,
-   "favor_hi": 50.78,
+   "favor_lo": 48.56,
+   "favor_hi": 50.74,
    "low_sample": false,
    "quadrant": "관심 부족",
    "mention_share": 0.13,
    "examples": [
     "이로하 저분 한국말은 완전 애기던데 일본말 쓰시니까 완전 배우톤이네",
-    "이로하는 말투는 엄청귀여운데 춤추면 미친거같고 또 은근히 보컬도 너무좋아지고있고"
+    "화가 158cm 까지 난 로하"
    ]
   },
   {
    "rank": 5,
    "name": "모카",
-   "favor": 43.71,
-   "interest": 46.86,
-   "intensity": 46.73,
-   "controversy": 0.32,
+   "favor": 43.27,
+   "interest": 43.89,
+   "intensity": 46.69,
+   "controversy": 0.33,
    "net": 0.35,
-   "n": 8078,
-   "share": 0.19,
+   "n": 8109,
+   "share": 0.18,
    "rank_lo": 5,
    "rank_hi": 5,
-   "favor_lo": 42.71,
-   "favor_hi": 44.67,
+   "favor_lo": 42.28,
+   "favor_hi": 44.2,
    "low_sample": false,
    "quadrant": "화제성",
-   "mention_share": 0.18,
+   "mention_share": 0.17,
    "examples": [
     "다행이야 모카소녀ㅜㅜ",
     "완전이거래알이다 모카양 미안해하지말어 잘햇어"
@@ -141,13 +141,13 @@
  ],
  "by_source": {
   "dcinside": {
-   "n": 26216,
+   "n": 27195,
    "pos_ratio": 0.38,
    "net": 0.23,
    "controversy": 0.39
   },
   "youtube": {
-   "n": 86715,
+   "n": 88144,
    "pos_ratio": 0.57,
    "net": 0.5,
    "controversy": 0.25
@@ -451,6 +451,19 @@
     "민주": 50.9,
     "이로하": 49.57,
     "모카": 43.71
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "favor": 55.16,
+   "interest": 84.02,
+   "mentions_per_day": 1281.54,
+   "members": {
+    "원희": 72.8,
+    "윤아": 50.93,
+    "민주": 50.4,
+    "이로하": 49.57,
+    "모카": 43.27
    }
   }
  ]

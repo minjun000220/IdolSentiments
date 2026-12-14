@@ -5,41 +5,41 @@
   "리센느",
   "RESCENE"
  ],
- "updated_at": "2026-12-13T09:54:06Z",
+ "updated_at": "2026-12-14T10:04:21Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 128502,
-  "sentences": 170084,
-  "mentions": 131846
+  "docs": 139331,
+  "sentences": 184926,
+  "mentions": 143528
  },
  "group": {
-  "favor": 60.68,
-  "favor_direct": 56.8,
-  "favor_members": 64.56,
-  "controversy": 0.26,
+  "favor": 60.58,
+  "favor_direct": 57.06,
+  "favor_members": 64.1,
+  "controversy": 0.25,
   "net": 0.49,
-  "energy": 64956.65,
-  "n": 131846.0,
-  "n_direct": 57742.0,
-  "interest": 85.59,
-  "mentions_per_day": 1464.96
+  "energy": 73169.83,
+  "n": 143528.0,
+  "n_direct": 63522.0,
+  "interest": 86.59,
+  "mentions_per_day": 1594.76
  },
  "members": [
   {
    "rank": 1,
    "name": "미나미",
-   "favor": 74.53,
-   "interest": 81.73,
-   "intensity": 63.61,
+   "favor": 74.63,
+   "interest": 83.44,
+   "intensity": 63.75,
    "controversy": 0.23,
-   "net": 0.54,
-   "n": 18949,
+   "net": 0.55,
+   "n": 20500,
    "share": 0.28,
    "rank_lo": 1,
    "rank_hi": 1,
-   "favor_lo": 74.12,
-   "favor_hi": 74.93,
+   "favor_lo": 74.25,
+   "favor_hi": 75.02,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.26,
@@ -51,103 +51,103 @@
   {
    "rank": 2,
    "name": "리브",
-   "favor": 65.57,
-   "interest": 55.17,
-   "intensity": 66.78,
+   "favor": 64.37,
+   "interest": 55.99,
+   "intensity": 66.07,
    "controversy": 0.21,
-   "net": 0.59,
-   "n": 12790,
-   "share": 0.17,
+   "net": 0.58,
+   "n": 13755,
+   "share": 0.16,
    "rank_lo": 2,
-   "rank_hi": 2,
-   "favor_lo": 64.55,
-   "favor_hi": 66.62,
+   "rank_hi": 3,
+   "favor_lo": 63.51,
+   "favor_hi": 65.18,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.17,
    "examples": [
     "리브가 진짜 배려심이 많음.",
-    "리브가 진짜 특이함 ㅋㅋ"
+    "리브 칭찬하고 기다리는 표정 너무 귀엽다 ㅋㅋ"
    ]
   },
   {
    "rank": 3,
    "name": "원이",
-   "favor": 63.96,
+   "favor": 62.99,
    "interest": 100.0,
-   "intensity": 50.74,
+   "intensity": 50.82,
    "controversy": 0.36,
    "net": 0.28,
-   "n": 23184,
-   "share": 0.33,
-   "rank_lo": 3,
+   "n": 24568,
+   "share": 0.32,
+   "rank_lo": 2,
    "rank_hi": 3,
-   "favor_lo": 62.96,
-   "favor_hi": 64.97,
+   "favor_lo": 62.07,
+   "favor_hi": 64.13,
    "low_sample": false,
    "quadrant": "인기",
    "mention_share": 0.31,
    "examples": [
     "원이의 이 웃는 얼굴이 너무 좋아",
-    "원이 웃음은 사람을 편안하게 만드는 무언가가 있는듯 ㅋㅋ"
+    "원이는 이런장르 노래가 찰떡이야❤"
    ]
   },
   {
    "rank": 4,
-   "name": "제나",
-   "favor": 52.49,
-   "interest": 40.04,
-   "intensity": 60.59,
-   "controversy": 0.22,
-   "net": 0.56,
-   "n": 9282,
-   "share": 0.1,
+   "name": "메이",
+   "favor": 53.21,
+   "interest": 45.78,
+   "intensity": 57.87,
+   "controversy": 0.28,
+   "net": 0.43,
+   "n": 11248,
+   "share": 0.13,
    "rank_lo": 4,
-   "rank_hi": 5,
-   "favor_lo": 51.71,
-   "favor_hi": 53.42,
+   "rank_hi": 4,
+   "favor_lo": 52.41,
+   "favor_hi": 53.92,
    "low_sample": false,
    "quadrant": "관심 부족",
-   "mention_share": 0.13,
+   "mention_share": 0.14,
    "examples": [
-    "뭐야 제나는 진짜 지금이 미모 저점이 맞다 매일매일 더 이뻐지네",
-    "우리 제나가 노래를 참 잘해요~"
+    "메이 : 키티 좋아하고 저런 비싼건 어린 메이가 잘 못사니까 선물해 주신 듯",
+    "메이 진짜 너무 예쁘다"
    ]
   },
   {
    "rank": 5,
-   "name": "메이",
-   "favor": 52.02,
-   "interest": 42.7,
-   "intensity": 57.07,
-   "controversy": 0.29,
-   "net": 0.42,
-   "n": 9899,
-   "share": 0.12,
-   "rank_lo": 4,
+   "name": "제나",
+   "favor": 51.46,
+   "interest": 40.44,
+   "intensity": 59.77,
+   "controversy": 0.23,
+   "net": 0.54,
+   "n": 9935,
+   "share": 0.1,
+   "rank_lo": 5,
    "rank_hi": 5,
-   "favor_lo": 51.15,
-   "favor_hi": 52.88,
+   "favor_lo": 50.62,
+   "favor_hi": 52.22,
    "low_sample": false,
    "quadrant": "관심 부족",
-   "mention_share": 0.13,
+   "mention_share": 0.12,
    "examples": [
-    "메이 부럽다 리센느콘서트 갈수있어서",
-    "햇살 메이가 제일 귀엽다!!!💚"
+    "뭐야 제나는 진짜 지금이 미모 저점이 맞다 매일매일 더 이뻐지네",
+    "제나가 최애 맞는듯.."
    ]
   }
  ],
  "by_source": {
   "dcinside": {
-   "n": 17604,
+   "n": 18065,
    "pos_ratio": 0.41,
    "net": 0.33,
-   "controversy": 0.34
+   "controversy": 0.33
   },
   "youtube": {
-   "n": 114242,
+   "n": 125463,
    "pos_ratio": 0.59,
-   "net": 0.49,
+   "net": 0.5,
    "controversy": 0.25
   }
  },
@@ -449,6 +449,19 @@
     "원이": 63.96,
     "제나": 52.49,
     "메이": 52.02
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "favor": 60.58,
+   "interest": 86.59,
+   "mentions_per_day": 1594.76,
+   "members": {
+    "미나미": 74.63,
+    "리브": 64.37,
+    "원이": 62.99,
+    "메이": 53.21,
+    "제나": 51.46
    }
   }
  ]
