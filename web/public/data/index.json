@@ -1,6 +1,30 @@
 {
  "groups": [
   {
+   "key": "hearts2hearts",
+   "name": "Hearts2Hearts",
+   "aliases": [
+    "Hearts2Hearts",
+    "하츠투하츠",
+    "H2H"
+   ],
+   "updated_at": "2026-12-17T06:22:08Z",
+   "favor": 41.73,
+   "interest": 29.42,
+   "members": [
+    "주은",
+    "에이나",
+    "유하",
+    "지우",
+    "카르멘",
+    "예온",
+    "스텔라",
+    "이안"
+   ],
+   "top_member": "주은",
+   "mentions": 1013
+  },
+  {
    "key": "ive",
    "name": "IVE",
    "aliases": [
