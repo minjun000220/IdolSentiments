@@ -1,0 +1,151 @@
+{
+ "key": "bigbang",
+ "name": "빅뱅",
+ "aliases": [
+  "빅뱅",
+  "BigBang"
+ ],
+ "updated_at": "2026-12-17T05:31:41Z",
+ "days": 90,
+ "sentiment_model": "anchor",
+ "counts": {
+  "docs": 121,
+  "sentences": 137,
+  "mentions": 35
+ },
+ "group": {
+  "favor": 35.78,
+  "favor_direct": 26.23,
+  "favor_members": 45.33,
+  "controversy": 0.51,
+  "net": -0.03,
+  "energy": 21.72,
+  "n": 35.0,
+  "n_direct": 31.0,
+  "interest": 3.86,
+  "mentions_per_day": 0.39
+ },
+ "members": [
+  {
+   "rank": 1,
+   "name": "지드래곤",
+   "favor": 49.32,
+   "interest": 100.0,
+   "intensity": 27.6,
+   "controversy": 0.28,
+   "net": 0.43,
+   "n": 3,
+   "share": 0.86,
+   "rank_lo": 1,
+   "rank_hi": 1,
+   "favor_lo": 44.75,
+   "favor_hi": 53.99,
+   "low_sample": true,
+   "quadrant": "인기",
+   "mention_share": 0.75,
+   "examples": [
+    "지드래곤 미국 complex 선정 역대 케이팝 드레서 1위",
+    "폼 좋은 최근자 지드래곤 패션 모음"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "태양",
+   "favor": 21.44,
+   "interest": 33.33,
+   "intensity": 26.55,
+   "controversy": 0.31,
+   "net": 0.38,
+   "n": 1,
+   "share": 0.14,
+   "rank_lo": 2,
+   "rank_hi": 2,
+   "favor_lo": 16.79,
+   "favor_hi": 26.4,
+   "low_sample": true,
+   "quadrant": "인기",
+   "mention_share": 0.25,
+   "examples": []
+  },
+  {
+   "rank": 3,
+   "name": "대성",
+   "favor": 18.61,
+   "interest": 0.0,
+   "intensity": 26.59,
+   "controversy": 0.0,
+   "net": 0.0,
+   "n": 0,
+   "share": 0.0,
+   "rank_lo": 3,
+   "rank_hi": 3,
+   "favor_lo": 13.92,
+   "favor_hi": 23.39,
+   "low_sample": true,
+   "quadrant": "인기",
+   "mention_share": 0.0,
+   "examples": []
+  },
+  {
+   "rank": 4,
+   "name": "T.O.P",
+   "favor": 18.61,
+   "interest": 0.0,
+   "intensity": 26.59,
+   "controversy": 0.0,
+   "net": 0.0,
+   "n": 0,
+   "share": 0.0,
+   "rank_lo": 4,
+   "rank_hi": 4,
+   "favor_lo": 13.92,
+   "favor_hi": 23.39,
+   "low_sample": true,
+   "quadrant": "인기",
+   "mention_share": 0.0,
+   "examples": []
+  },
+  {
+   "rank": 5,
+   "name": "승리",
+   "favor": 18.61,
+   "interest": 0.0,
+   "intensity": 26.59,
+   "controversy": 0.0,
+   "net": 0.0,
+   "n": 0,
+   "share": 0.0,
+   "rank_lo": 5,
+   "rank_hi": 5,
+   "favor_lo": 13.92,
+   "favor_hi": 23.39,
+   "low_sample": true,
+   "quadrant": "인기",
+   "mention_share": 0.0,
+   "examples": []
+  }
+ ],
+ "by_source": {
+  "dcinside": {
+   "n": 35,
+   "pos_ratio": 0.27,
+   "net": -0.03,
+   "controversy": 0.51
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "favor": 35.78,
+   "interest": 3.86,
+   "mentions_per_day": 0.39,
+   "members": {
+    "지드래곤": 49.32,
+    "태양": 21.44,
+    "대성": 18.61,
+    "T.O.P": 18.61,
+    "승리": 18.61
+   }
+  }
+ ]
+}

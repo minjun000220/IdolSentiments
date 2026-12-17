@@ -1,0 +1,56 @@
+# 자동 생성됨 (출처: wikidata:Q282104). 멤버/별칭/갤러리가 틀리면 직접 고쳐도 됩니다.
+# 다시 만들려면: python main.py setup "빅뱅" --refresh
+group:
+  name: 빅뱅
+  aliases:
+  - 빅뱅
+  - BigBang
+members:
+  지드래곤:
+    aliases:
+    - 지드래곤
+    - G-Dragon
+    - G Dragon
+    - G-DRAGON
+    - 쥐 드래곤
+    - G드래곤
+    - G-드래곤
+    - 지 드래곤
+    - Kwon Ji-yong
+    - GD of Big Bang
+    - GD
+  태양:
+    aliases:
+    - 태양
+    - Taeyang
+    - 태양 가수
+    - 빅뱅의 태양
+    - Dong Young-bae
+    - Sol
+  대성:
+    aliases:
+    - 대성
+    - Daesung
+  T.O.P:
+    aliases:
+    - T.O.P
+    - T.O.P.
+    - Choi Seung-hyun
+    - TOP
+    - Tabi
+  승리:
+    aliases:
+    - 승리
+    - Seungri
+    - Lee Seung-hyun
+    - V.I
+    - Victory
+youtube:
+  queries: []
+  channel_ids: []
+dcinside:
+  galleries:
+  - id: bigbang
+    type: main
+    mode: list
+    name: 빅뱅

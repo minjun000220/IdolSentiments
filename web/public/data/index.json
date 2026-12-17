@@ -90,6 +90,26 @@
    "mentions": 114847
   },
   {
+   "key": "bigbang",
+   "name": "빅뱅",
+   "aliases": [
+    "빅뱅",
+    "BigBang"
+   ],
+   "updated_at": "2026-12-17T05:31:41Z",
+   "favor": 35.78,
+   "interest": 3.86,
+   "members": [
+    "지드래곤",
+    "태양",
+    "대성",
+    "T.O.P",
+    "승리"
+   ],
+   "top_member": "지드래곤",
+   "mentions": 35
+  },
+  {
    "key": "girlsgeneration",
    "name": "소녀시대",
    "aliases": [
