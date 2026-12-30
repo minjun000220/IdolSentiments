@@ -5,132 +5,150 @@
   "빅뱅",
   "BigBang"
  ],
- "updated_at": "2026-12-17T05:31:41Z",
+ "updated_at": "2026-12-29T23:40:02Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 121,
-  "sentences": 137,
-  "mentions": 35
+  "docs": 47085,
+  "sentences": 60599,
+  "mentions": 47513
  },
  "group": {
-  "favor": 35.78,
-  "favor_direct": 26.23,
-  "favor_members": 45.33,
-  "controversy": 0.51,
-  "net": -0.03,
-  "energy": 21.72,
-  "n": 35.0,
-  "n_direct": 31.0,
-  "interest": 3.86,
-  "mentions_per_day": 0.39
+  "favor": 57.62,
+  "favor_direct": 53.06,
+  "favor_members": 62.17,
+  "controversy": 0.24,
+  "net": 0.52,
+  "energy": 19734.13,
+  "n": 47513.0,
+  "n_direct": 26363.0,
+  "interest": 73.62,
+  "mentions_per_day": 527.92
  },
  "members": [
   {
    "rank": 1,
    "name": "지드래곤",
-   "favor": 49.32,
+   "favor": 68.71,
    "interest": 100.0,
-   "intensity": 27.6,
-   "controversy": 0.28,
-   "net": 0.43,
-   "n": 3,
-   "share": 0.86,
+   "intensity": 55.3,
+   "controversy": 0.24,
+   "net": 0.53,
+   "n": 8584,
+   "share": 0.36,
    "rank_lo": 1,
-   "rank_hi": 1,
-   "favor_lo": 44.75,
-   "favor_hi": 53.99,
-   "low_sample": true,
+   "rank_hi": 2,
+   "favor_lo": 68.01,
+   "favor_hi": 69.4,
+   "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.75,
+   "mention_share": 0.41,
    "examples": [
-    "지드래곤 미국 complex 선정 역대 케이팝 드레서 1위",
-    "폼 좋은 최근자 지드래곤 패션 모음"
+    "딴건 몰라도 gd 춤선은 진짜 유니크함.",
+    "지드래곤은 어릴적 부터 자기의 모든걸 다해 열심히 연습하고 갈고 닦아 온, 장난 일도 없던 성격이였는데."
    ]
   },
   {
    "rank": 2,
    "name": "태양",
-   "favor": 21.44,
-   "interest": 33.33,
-   "intensity": 26.55,
-   "controversy": 0.31,
-   "net": 0.38,
-   "n": 1,
-   "share": 0.14,
-   "rank_lo": 2,
+   "favor": 67.01,
+   "interest": 57.0,
+   "intensity": 60.35,
+   "controversy": 0.21,
+   "net": 0.57,
+   "n": 4893,
+   "share": 0.27,
+   "rank_lo": 1,
    "rank_hi": 2,
-   "favor_lo": 16.79,
-   "favor_hi": 26.4,
-   "low_sample": true,
+   "favor_lo": 65.12,
+   "favor_hi": 68.71,
+   "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.25,
-   "examples": []
+   "mention_share": 0.23,
+   "examples": [
+    "나린이 기개가 미쳤음 태양 말고 이 파트 제대로 소화하는 사람 처음봤다",
+    "태양이 그랬다 지용이가 자기가 아는사람중 젤 착하다고~~이들도 그걸알아서 지켜주고 싶은거겠지 진짜 좋우 사람"
+   ]
   },
   {
    "rank": 3,
    "name": "대성",
-   "favor": 18.61,
-   "interest": 0.0,
-   "intensity": 26.59,
-   "controversy": 0.0,
-   "net": 0.0,
-   "n": 0,
-   "share": 0.0,
+   "favor": 64.08,
+   "interest": 37.52,
+   "intensity": 60.96,
+   "controversy": 0.22,
+   "net": 0.56,
+   "n": 3221,
+   "share": 0.23,
    "rank_lo": 3,
    "rank_hi": 3,
-   "favor_lo": 13.92,
-   "favor_hi": 23.39,
-   "low_sample": true,
-   "quadrant": "인기",
-   "mention_share": 0.0,
-   "examples": []
+   "favor_lo": 62.44,
+   "favor_hi": 66.0,
+   "low_sample": false,
+   "quadrant": "조용한 호감",
+   "mention_share": 0.15,
+   "examples": [
+    "대성오빠 진짜너무 알러뷰💕",
+    "대성씨 긴장해야게써 트레저 너무 잘하네"
+   ]
   },
   {
    "rank": 4,
-   "name": "T.O.P",
-   "favor": 18.61,
-   "interest": 0.0,
-   "intensity": 26.59,
-   "controversy": 0.0,
-   "net": 0.0,
-   "n": 0,
-   "share": 0.0,
+   "name": "승리",
+   "favor": 33.01,
+   "interest": 46.82,
+   "intensity": 37.51,
+   "controversy": 0.46,
+   "net": 0.08,
+   "n": 4019,
+   "share": 0.12,
    "rank_lo": 4,
    "rank_hi": 4,
-   "favor_lo": 13.92,
-   "favor_hi": 23.39,
-   "low_sample": true,
-   "quadrant": "인기",
-   "mention_share": 0.0,
-   "examples": []
+   "favor_lo": 31.82,
+   "favor_hi": 34.12,
+   "low_sample": false,
+   "quadrant": "논란 중심",
+   "mention_share": 0.19,
+   "examples": [
+    "광주 충장로 밀리오레에서 춤 췄던 따까리 승리 마니 컸네.",
+    "승리 눈빛에서 개 신나하는거 느껴짐"
+   ]
   },
   {
    "rank": 5,
-   "name": "승리",
-   "favor": 18.61,
-   "interest": 0.0,
-   "intensity": 26.59,
-   "controversy": 0.0,
-   "net": 0.0,
-   "n": 0,
-   "share": 0.0,
+   "name": "T.O.P",
+   "favor": 27.84,
+   "interest": 5.04,
+   "intensity": 38.34,
+   "controversy": 0.38,
+   "net": 0.23,
+   "n": 433,
+   "share": 0.02,
    "rank_lo": 5,
    "rank_hi": 5,
-   "favor_lo": 13.92,
-   "favor_hi": 23.39,
-   "low_sample": true,
-   "quadrant": "인기",
-   "mention_share": 0.0,
-   "examples": []
+   "favor_lo": 25.29,
+   "favor_hi": 30.16,
+   "low_sample": false,
+   "quadrant": "관심 부족",
+   "mention_share": 0.02,
+   "examples": [
+    "하루토 TOP 랩 파트 소화하는 거 진짜 너무 좋았어요ㅋㅋ",
+    "Omg Annie as t.o.p is such a perfect vision"
+   ]
   }
  ],
  "by_source": {
   "dcinside": {
-   "n": 35,
-   "pos_ratio": 0.27,
-   "net": -0.03,
-   "controversy": 0.51
+   "n": 36,
+   "pos_ratio": 0.24,
+   "net": -0.09,
+   "controversy": 0.54
+  },
+  "youtube": {
+   "n": 47477,
+   "pos_ratio": 0.54,
+   "net": 0.52,
+   "controversy": 0.24
   }
  },
  "history": [
@@ -145,6 +163,19 @@
     "대성": 18.61,
     "T.O.P": 18.61,
     "승리": 18.61
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "favor": 57.62,
+   "interest": 73.62,
+   "mentions_per_day": 527.92,
+   "members": {
+    "지드래곤": 68.71,
+    "태양": 67.01,
+    "대성": 64.08,
+    "승리": 33.01,
+    "T.O.P": 27.84
    }
   }
  ]
