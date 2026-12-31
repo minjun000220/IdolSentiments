@@ -5,25 +5,25 @@
   "빅뱅",
   "BigBang"
  ],
- "updated_at": "2026-12-30T23:40:32Z",
+ "updated_at": "2026-12-31T23:39:01Z",
  "days": 90,
  "sentiment_model": "anchor",
  "counts": {
-  "docs": 48081,
-  "sentences": 61870,
-  "mentions": 48569
+  "docs": 48289,
+  "sentences": 62221,
+  "mentions": 48585
  },
  "group": {
-  "favor": 57.72,
-  "favor_direct": 52.76,
-  "favor_members": 62.67,
-  "controversy": 0.24,
+  "favor": 57.45,
+  "favor_direct": 52.29,
+  "favor_members": 62.6,
+  "controversy": 0.25,
   "net": 0.51,
-  "energy": 19805.48,
-  "n": 48569.0,
-  "n_direct": 27107.0,
-  "interest": 73.88,
-  "mentions_per_day": 539.66
+  "energy": 19595.09,
+  "n": 48585.0,
+  "n_direct": 26751.0,
+  "interest": 73.89,
+  "mentions_per_day": 539.83
  },
  "members": [
   {
@@ -34,15 +34,15 @@
    "intensity": 55.3,
    "controversy": 0.24,
    "net": 0.53,
-   "n": 8617,
+   "n": 8620,
    "share": 0.35,
    "rank_lo": 1,
    "rank_hi": 2,
-   "favor_lo": 68.16,
-   "favor_hi": 69.35,
+   "favor_lo": 68.13,
+   "favor_hi": 69.44,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.4,
+   "mention_share": 0.39,
    "examples": [
     "딴건 몰라도 gd 춤선은 진짜 유니크함.",
     "지드래곤은 어릴적 부터 자기의 모든걸 다해 열심히 연습하고 갈고 닦아 온, 장난 일도 없던 성격이였는데."
@@ -51,20 +51,20 @@
   {
    "rank": 2,
    "name": "태양",
-   "favor": 67.01,
-   "interest": 57.73,
-   "intensity": 60.11,
+   "favor": 67.39,
+   "interest": 60.82,
+   "intensity": 59.69,
    "controversy": 0.22,
-   "net": 0.57,
-   "n": 4975,
+   "net": 0.56,
+   "n": 5243,
    "share": 0.27,
    "rank_lo": 1,
    "rank_hi": 3,
-   "favor_lo": 65.43,
-   "favor_hi": 68.98,
+   "favor_lo": 65.39,
+   "favor_hi": 69.28,
    "low_sample": false,
    "quadrant": "인기",
-   "mention_share": 0.23,
+   "mention_share": 0.24,
    "examples": [
     "나린이 기개가 미쳤음 태양 말고 이 파트 제대로 소화하는 사람 처음봤다",
     "태양이 그랬다 지용이가 자기가 아는사람중 젤 착하다고~~이들도 그걸알아서 지켜주고 싶은거겠지 진짜 좋우 사람"
@@ -73,17 +73,17 @@
   {
    "rank": 3,
    "name": "대성",
-   "favor": 65.94,
+   "favor": 66.0,
    "interest": 39.58,
-   "intensity": 61.28,
+   "intensity": 61.3,
    "controversy": 0.22,
    "net": 0.57,
-   "n": 3411,
+   "n": 3412,
    "share": 0.24,
    "rank_lo": 2,
    "rank_hi": 3,
-   "favor_lo": 64.16,
-   "favor_hi": 67.8,
+   "favor_lo": 64.2,
+   "favor_hi": 67.83,
    "low_sample": false,
    "quadrant": "조용한 호감",
    "mention_share": 0.16,
@@ -95,39 +95,39 @@
   {
    "rank": 4,
    "name": "승리",
-   "favor": 32.97,
-   "interest": 46.66,
-   "intensity": 37.5,
-   "controversy": 0.46,
-   "net": 0.08,
-   "n": 4021,
+   "favor": 33.0,
+   "interest": 48.0,
+   "intensity": 37.07,
+   "controversy": 0.47,
+   "net": 0.06,
+   "n": 4138,
    "share": 0.12,
    "rank_lo": 4,
    "rank_hi": 4,
-   "favor_lo": 31.67,
-   "favor_hi": 34.18,
+   "favor_lo": 31.73,
+   "favor_hi": 34.29,
    "low_sample": false,
    "quadrant": "논란 중심",
    "mention_share": 0.19,
    "examples": [
-    "광주 충장로 밀리오레에서 춤 췄던 따까리 승리 마니 컸네.",
-    "승리 눈빛에서 개 신나하는거 느껴짐"
+    "승리 깜빵 축하 .🎉🎉🎉",
+    "광주 충장로 밀리오레에서 춤 췄던 따까리 승리 마니 컸네."
    ]
   },
   {
    "rank": 5,
    "name": "T.O.P",
-   "favor": 28.35,
-   "interest": 5.08,
-   "intensity": 39.01,
-   "controversy": 0.37,
-   "net": 0.25,
-   "n": 438,
+   "favor": 27.92,
+   "interest": 4.88,
+   "intensity": 38.39,
+   "controversy": 0.39,
+   "net": 0.22,
+   "n": 421,
    "share": 0.02,
    "rank_lo": 5,
    "rank_hi": 5,
-   "favor_lo": 25.74,
-   "favor_hi": 31.06,
+   "favor_lo": 25.41,
+   "favor_hi": 30.7,
    "low_sample": false,
    "quadrant": "관심 부족",
    "mention_share": 0.02,
@@ -145,10 +145,10 @@
    "controversy": 0.54
   },
   "youtube": {
-   "n": 48533,
+   "n": 48549,
    "pos_ratio": 0.54,
-   "net": 0.52,
-   "controversy": 0.24
+   "net": 0.51,
+   "controversy": 0.25
   }
  },
  "history": [
@@ -189,6 +189,19 @@
     "대성": 65.94,
     "승리": 32.97,
     "T.O.P": 28.35
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "favor": 57.45,
+   "interest": 73.89,
+   "mentions_per_day": 539.83,
+   "members": {
+    "지드래곤": 68.71,
+    "태양": 67.39,
+    "대성": 66.0,
+    "승리": 33.0,
+    "T.O.P": 27.92
    }
   }
  ]
